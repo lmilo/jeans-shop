@@ -1,73 +1,41 @@
-# React + TypeScript + Vite
+# 👖 Premium Denim E-Commerce Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Estado](https://img.shields.io/badge/Status-Production--Ready-brightgreen?style=for-the-badge)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-Currently, two official plugins are available:
+Una solución de interfaz moderna y minimalista diseñada específicamente para boutiques de moda de alta gama. Este proyecto se enfoca en la conversión de usuarios mediante una experiencia visual editorial y una arquitectura de componentes escalable.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Objetivo del Proyecto
+Desarrollar una landing page de alto impacto visual que resuelva la fricción entre la visualización de producto y la compra final, optimizando la navegación para dispositivos móviles y priorizando la estética minimalista.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Key Features
 
-## Expanding the ESLint configuration
+* **Responsive Grid Architecture:** Layout asimétrico que se adapta dinámicamente de visualización editorial (Desktop) a navegación vertical fluida (Mobile).
+* **Dynamic UI Components:** * *Navbar Inteligente:* Sistema de detección de scroll con cambio de contraste y soporte para Glassmorphism.
+    * *Interactive Gallery:* Sistema de visualización de estilos con efectos de escala y superposición de capas.
+* **Performance Focused:** Desarrollado sobre Vite para asegurar tiempos de carga mínimos y una puntuación óptima en Core Web Vitals.
+* **Conversion Oriented:** Call-to-actions estratégicos diseñados para dirigir el flujo de usuario hacia canales de venta directa (WhatsApp/Maps).
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Stack Tecnológico
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+* **Core:** [React.js](https://reactjs.org/)
+* **Bundler:** [Vite](https://vitejs.dev/)
+* **Styles:** [Tailwind CSS](https://tailwindcss.com/) para un diseño atómico y utilitario.
+* **Icons:** [Lucide React](https://lucide.dev/) para iconografía vectorial ligera.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📦 Estructura de Archivos
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+```text
+src/
+ ├── components/
+ │    ├── layout/       # Header, Footer, Hero
+ │    ├── sections/     # Gallery, Process, Location
+ │    └── ui/           # Botones y componentes reutilizables
+ ├── constants/         # Enlaces y configuración global
+ └── App.tsx            # Orquestador principal
