@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores de marca */
+  --color-brand-dark: #121212;
+  --color-brand-cream: #F9F9F9;
+  --color-brand-accent: #1e3a8a;
+  --color-brand-muted: #6B7280;
+
+  /* Fuentes */
+  --font-serif: "Prata", serif;
+  --font-sans: "Inter", sans-serif;
+
+  /* Espaciado de letras para estatus */
+  --letter-spacing-widest: 0.25em;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Prata&display=swap');
+
+/* Estilos base */
+@layer base {
+  body {
+    @apply bg-brand-cream text-brand-dark font-sans antialiased;
+  }
+}
