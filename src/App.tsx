@@ -4,7 +4,7 @@ import { ValueProp } from './components/layout/Valueprop';
 import { StyleGallery } from './components/layout/StyleGallery';
 import { Process } from './components/layout/Process';
 import { Location } from './components/layout/Location';
-import { BRAND_LINKS } from './constants/links';
+import { BRAND_LINKS, buildWhatsAppLink } from './constants/links';
 import { Instagram, Send } from 'lucide-react';
 
 function App() {
@@ -30,7 +30,7 @@ function App() {
       <footer className="bg-brand-dark text-white py-16 px-6">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="text-center md:text-left">
-            <h3 className="font-serif text-2xl tracking-widest uppercase mb-2">Denim Soul</h3>
+            <h3 className="font-serif text-2xl tracking-widest uppercase mb-2">Indigo Atelier</h3>
             <p className="text-gray-400 text-xs tracking-widest uppercase">
               Estilo en movimiento • Medellín, CO
             </p>
@@ -40,14 +40,16 @@ function App() {
           <div className="flex gap-8">
             <a 
               href={BRAND_LINKS.instagram} 
-              target="_blank" 
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-widest"
             >
               <Instagram size={18} /> Instagram
             </a>
             <a 
               href={BRAND_LINKS.whatsappChannel} 
-              target="_blank" 
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 text-gray-400 hover:text-white transition-colors text-sm uppercase tracking-widest"
             >
               <Send size={18} /> Canal
@@ -56,7 +58,7 @@ function App() {
         </div>
         
         <div className="mt-12 text-center border-t border-white/10 pt-8">
-          <p className="text-[10px] text-gray-500 uppercase tracking-[0.3em]">
+          <p className="text-[10px] text-gray-400 uppercase tracking-[0.3em]">
             © 2026 • Todos los derechos reservados
           </p>
         </div>
@@ -64,7 +66,7 @@ function App() {
 
       {/* Botón flotante de WhatsApp (Siempre visible) */}
       <a
-        href={BRAND_LINKS.whatsapp}
+        href={buildWhatsAppLink()}
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-8 right-8 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform z-50"

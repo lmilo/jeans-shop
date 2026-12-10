@@ -1,5 +1,5 @@
 import { MessageSquare, Camera, Truck } from 'lucide-react';
-import { BRAND_LINKS } from '../../constants/links';
+import { buildWhatsAppLink } from '../../constants/links';
 
 export const Process = () => {
   const steps = [
@@ -69,7 +69,7 @@ export const Process = () => {
         {/* Botón de Acción con estilo sofisticado */}
         <div className="mt-20 md:mt-24 text-center">
           <a 
-            href={BRAND_LINKS.whatsapp}
+            href={buildWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block w-full md:w-auto border border-brand-dark px-16 py-5 text-[10px] font-bold uppercase tracking-[0.3em] hover:bg-brand-dark hover:text-white transition-all duration-500 shadow-sm active:scale-95"

@@ -60,8 +60,8 @@ export const Location = () => {
             
             <div className="w-full h-full grayscale-[0.5] hover:grayscale-0 transition-all duration-1000">
                <iframe 
-                title="mapa-ubicacion"
-                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d350.598808867694!2d-75.59624257778414!3d6.187888843034761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1771348842599!5m2!1ses-419!2sco"
+                title="Mapa de Medellín"
+                src="https://www.google.com/maps?q=Medell%C3%ADn&output=embed"
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 

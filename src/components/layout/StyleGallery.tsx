@@ -2,23 +2,23 @@ export const StyleGallery = () => {
   const styles = [
     {
       title: "Wide Leg High-Rise",
-      image: "https://i.pinimg.com/736x/89/7c/c0/897cc0c5ea301291b586fa275f67b579.jpg",
+      image: "/img/wide.webp",
       size: "md:col-span-2 md:row-span-2" 
     },
     {
       title: "Mom Fit Style",
-      image: "https://i.pinimg.com/736x/3e/bb/ff/3ebbff52b1b9d605ce5a53322e5bca42.jpg",
+      image: "/img/mom.webp",
       size: "md:col-span-1 md:row-span-1"
     },
     {
       title: "Skinny Classic",
-      image: "https://www.instyle.com/thmb/A9P_2ds7jt1qL5tcr_NA2cHZh4Y=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1438135547-140f78a43d98490c87dcae41f540ef75.jpg",
+      image: "/img/skinny.webp",
       size: "md:col-span-1 md:row-span-2"
     },
     {
       title: "Essential Denim",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPqsvD44o4nZvE7RZBULmN50PMP1Uhf3mcBw&s",
-      size: "md:col-span-1 md:row-span-1"
+      image: "/img/essential.webp",
+      size: "md:col-span-2 md:row-span-1"
     }
   ];
 

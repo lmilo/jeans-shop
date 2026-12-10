@@ -1,4 +1,4 @@
-import { BRAND_LINKS } from "../../constants/links";
+import { buildWhatsAppLink } from "../../constants/links";
 
 export const Hero = () => {
   return (
@@ -7,8 +7,8 @@ export const Hero = () => {
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-black/40 z-10" /> {/* Overlay para legibilidad */}
         <img 
-          src="https://png.pngtree.com/background/20240610/original/pngtree-a-detailed-photograph-of-neatly-arranged-denim-jeans-piled-high-in-picture-image_9274866.jpg" 
-          alt="Denim Soul Premium Background" 
+          src="/img/hero.webp" 
+          alt="Pila de jeans doblados en un estante de madera" 
           className="w-full h-full object-cover animate-slow-zoom"
         />
       </div>
@@ -20,7 +20,7 @@ export const Hero = () => {
         </span>
         
         <h1 className="text-white text-4xl md:text-8xl font-serif tracking-[0.15em] uppercase mb-8 leading-tight animate-fade-in-up-delay">
-          Denim Soul
+          Indigo Atelier
         </h1>
         
         <p className="text-brand-cream/90 text-xs md:text-sm tracking-[0.3em] uppercase mb-12 max-w-xl mx-auto leading-relaxed animate-fade-in-up-delay-2">
@@ -30,7 +30,7 @@ export const Hero = () => {
         
         <div className="flex flex-col md:flex-row items-center justify-center gap-6 animate-fade-in-up-delay-3">
           <a 
-            href={BRAND_LINKS.whatsapp}
+            href={buildWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full md:w-auto bg-white text-brand-dark px-12 py-5 uppercase tracking-[0.2em] text-[10px] font-extrabold hover:bg-brand-cream hover:scale-105 transition-all duration-300 shadow-xl"

@@ -36,7 +36,7 @@ export const Header = () => {
           <span className={`font-serif text-2xl tracking-[0.2em] uppercase transition-colors duration-300 ${
             isScrolled ? 'text-brand-dark' : 'text-white'
           }`}>
-            Denim Soul
+            Indigo Atelier
           </span>
           <span className={`text-[7px] md:text-[8px] tracking-[0.4em] uppercase transition-colors duration-300 ${
             isScrolled ? 'text-brand-muted' : 'text-gray-300'
