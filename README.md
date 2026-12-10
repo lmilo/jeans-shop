@@ -1,41 +1,48 @@
-# 👖 Premium Denim E-Commerce Landing Page
+# Indigo Atelier — landing de tienda de jeans
 
-![Estado](https://img.shields.io/badge/Status-Production--Ready-brightgreen?style=for-the-badge)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+Landing de una boutique ficticia de denim en Medellín, hecha como **caso de diseño**: hero editorial, galería asimétrica de estilos, proceso de compra y ubicación, con conversión dirigida a WhatsApp. Marca, teléfono, dirección e imágenes son de ejemplo.
 
-Una solución de interfaz moderna y minimalista diseñada específicamente para boutiques de moda de alta gama. Este proyecto se enfoca en la conversión de usuarios mediante una experiencia visual editorial y una arquitectura de componentes escalable.
+![Captura de la landing](docs/captura.webp)
 
----
+## Stack
 
-## 🎯 Objetivo del Proyecto
-Desarrollar una landing page de alto impacto visual que resuelva la fricción entre la visualización de producto y la compra final, optimizando la navegación para dispositivos móviles y priorizando la estética minimalista.
+React 19 · TypeScript · Vite 7 · Tailwind CSS 4 · lucide-react · Vitest + Testing Library · GitHub Actions.
 
-## 🚀 Key Features
+## Uso
 
-* **Responsive Grid Architecture:** Layout asimétrico que se adapta dinámicamente de visualización editorial (Desktop) a navegación vertical fluida (Mobile).
-* **Dynamic UI Components:** * *Navbar Inteligente:* Sistema de detección de scroll con cambio de contraste y soporte para Glassmorphism.
-    * *Interactive Gallery:* Sistema de visualización de estilos con efectos de escala y superposición de capas.
-* **Performance Focused:** Desarrollado sobre Vite para asegurar tiempos de carga mínimos y una puntuación óptima en Core Web Vitals.
-* **Conversion Oriented:** Call-to-actions estratégicos diseñados para dirigir el flujo de usuario hacia canales de venta directa (WhatsApp/Maps).
+```bash
+npm install
+npm run dev      # http://localhost:5183
+npm run lint
+npm test
+npm run build
+```
 
-## 🛠️ Stack Tecnológico
+## Decisiones de diseño
 
-* **Core:** [React.js](https://reactjs.org/)
-* **Bundler:** [Vite](https://vitejs.dev/)
-* **Styles:** [Tailwind CSS](https://tailwindcss.com/) para un diseño atómico y utilitario.
-* **Icons:** [Lucide React](https://lucide.dev/) para iconografía vectorial ligera.
+- **Editorial y sobrio:** serif Prata en mayúsculas con tracking amplio frente a Inter para el cuerpo; paleta crema, negro e índigo (`_branding/TOKENS.md`).
+- **Galería asimétrica:** rejilla de 3 columnas en escritorio que colapsa a una columna en móvil (probado a 375 px, sin desbordes).
+- **Un solo CTA:** todos los botones de WhatsApp salen de `buildWhatsAppLink()` (`src/constants/links.ts`), con el mensaje codificado y cubierto por tests.
+- **Imágenes propias:** generadas con IA y servidas en WebP desde `public/img/` (ver `public/CREDITOS.md`), sin hotlinks.
+- **Accesibilidad básica:** `alt` en todas las imágenes, `lang="es"`, `rel="noopener noreferrer"` en enlaces externos y texto secundario con contraste AA.
 
----
+## Rendimiento
 
-## 📦 Estructura de Archivos
+Build de producción: JS 213 kB (67 kB gzip), CSS 31 kB (6 kB gzip). Imágenes WebP de 14 a 132 kB. No se ha medido Lighthouse todavía; no hay demo desplegada.
 
-```text
-src/
- ├── components/
- │    ├── layout/       # Header, Footer, Hero
- │    ├── sections/     # Gallery, Process, Location
- │    └── ui/           # Botones y componentes reutilizables
- ├── constants/         # Enlaces y configuración global
- └── App.tsx            # Orquestador principal
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
+
+<details>
+<summary>English summary</summary>
+
+A landing page for a fictional denim boutique in Medellín, built as a design case study: editorial hero, asymmetric style gallery, a three-step buying flow and a location section, with all calls to action routed to WhatsApp. Brand, phone number, address and images are placeholders (images are AI-generated, see `public/CREDITOS.md`).
+
+**Stack:** React 19, TypeScript, Vite 7, Tailwind CSS 4, Vitest + Testing Library, GitHub Actions (lint, test, build).
+
+**Run:** `npm install && npm run dev` (port 5183).
+
+**Notes:** no live demo is deployed and Lighthouse has not been measured yet. Production build is 67 kB gzip JS and 6 kB gzip CSS.
+
+</details>
